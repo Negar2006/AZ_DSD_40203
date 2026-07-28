@@ -1,0 +1,714 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// VENDOR "Altera"
+// PROGRAM "Quartus II 64-Bit"
+// VERSION "Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition"
+
+// DATE "04/27/2026 10:36:14"
+
+// 
+// Device: Altera EP4CGX15BF14C6 Package FBGA169
+// 
+
+// 
+// This Verilog file should be used for ModelSim-Altera (Verilog) only
+// 
+
+`timescale 1 ps/ 1 ps
+
+module main_project (
+	out,
+	A0,
+	A4,
+	A1,
+	A5,
+	A2,
+	A6,
+	A3,
+	A7,
+	A8,
+	A12,
+	A9,
+	A13,
+	A10,
+	A14,
+	A11,
+	A15);
+output 	out;
+input 	A0;
+input 	A4;
+input 	A1;
+input 	A5;
+input 	A2;
+input 	A6;
+input 	A3;
+input 	A7;
+input 	A8;
+input 	A12;
+input 	A9;
+input 	A13;
+input 	A10;
+input 	A14;
+input 	A11;
+input 	A15;
+
+wire gnd;
+wire vcc;
+wire unknown;
+
+assign gnd = 1'b0;
+assign vcc = 1'b1;
+assign unknown = 1'bx;
+
+tri1 devclrn;
+tri1 devpor;
+tri1 devoe;
+wire \inst2|inst5~0_combout ;
+wire \inst0|inst3~0_combout ;
+wire \inst2|inst5~1_combout ;
+wire \inst2|inst5~2_combout ;
+wire \inst2|inst19~combout ;
+wire \A2~input_o ;
+wire \A10~input_o ;
+wire \out~output_o ;
+wire \A12~input_o ;
+wire \A9~input_o ;
+wire \A13~input_o ;
+wire \inst1|inst3~0_combout ;
+wire \A0~input_o ;
+wire \A4~input_o ;
+wire \inst2|inst10~0_combout ;
+wire \inst2|inst3~combout ;
+wire \A11~input_o ;
+wire \A14~input_o ;
+wire \A8~input_o ;
+wire \inst1|inst13~0_combout ;
+wire \inst1|inst7~0_combout ;
+wire \inst1|inst7~1_combout ;
+wire \inst2|inst13~combout ;
+wire \inst1|inst5~0_combout ;
+wire \inst2|inst16~combout ;
+wire \inst2|inst7~combout ;
+wire \inst2|inst~0_combout ;
+wire \inst15~0_combout ;
+wire \A3~input_o ;
+wire \A6~input_o ;
+wire \A1~input_o ;
+wire \A5~input_o ;
+wire \inst0|inst13~0_combout ;
+wire \inst0|inst7~0_combout ;
+wire \inst0|inst7~1_combout ;
+wire \inst19~0_combout ;
+wire \inst0|inst5~0_combout ;
+wire \inst19~1_combout ;
+wire \A15~input_o ;
+wire \inst1|inst19~0_combout ;
+wire \A7~input_o ;
+wire \inst0|inst19~0_combout ;
+wire \inst12~combout ;
+wire \inst15~1_combout ;
+
+
+cycloneiv_lcell_comb \inst2|inst5~0 (
+// Equation(s):
+// \inst2|inst5~0_combout  = \A6~input_o  $ (\A10~input_o  $ (\A14~input_o ))
+
+	.dataa(\A6~input_o ),
+	.datab(\A10~input_o ),
+	.datac(\A14~input_o ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst2|inst5~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst2|inst5~0 .lut_mask = 16'h9696;
+defparam \inst2|inst5~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst0|inst3~0 (
+// Equation(s):
+// \inst0|inst3~0_combout  = \A1~input_o  $ (\A5~input_o  $ (((\A0~input_o  & \A4~input_o ))))
+
+	.dataa(\A0~input_o ),
+	.datab(\A4~input_o ),
+	.datac(\A1~input_o ),
+	.datad(\A5~input_o ),
+	.cin(gnd),
+	.combout(\inst0|inst3~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst0|inst3~0 .lut_mask = 16'h8778;
+defparam \inst0|inst3~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst2|inst5~1 (
+// Equation(s):
+// \inst2|inst5~1_combout  = \inst1|inst13~0_combout  $ (((\inst0|inst3~0_combout  & ((\inst2|inst10~0_combout ) # (!\inst1|inst3~0_combout ))) # (!\inst0|inst3~0_combout  & (\inst2|inst10~0_combout  & !\inst1|inst3~0_combout ))))
+
+	.dataa(\inst1|inst13~0_combout ),
+	.datab(\inst0|inst3~0_combout ),
+	.datac(\inst2|inst10~0_combout ),
+	.datad(\inst1|inst3~0_combout ),
+	.cin(gnd),
+	.combout(\inst2|inst5~1_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst2|inst5~1 .lut_mask = 16'h6A56;
+defparam \inst2|inst5~1 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst2|inst5~2 (
+// Equation(s):
+// \inst2|inst5~2_combout  = \A2~input_o  $ (\inst0|inst13~0_combout  $ (\inst2|inst5~0_combout  $ (\inst2|inst5~1_combout )))
+
+	.dataa(\A2~input_o ),
+	.datab(\inst0|inst13~0_combout ),
+	.datac(\inst2|inst5~0_combout ),
+	.datad(\inst2|inst5~1_combout ),
+	.cin(gnd),
+	.combout(\inst2|inst5~2_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst2|inst5~2 .lut_mask = 16'h6996;
+defparam \inst2|inst5~2 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst2|inst19 (
+// Equation(s):
+// \inst2|inst19~combout  = (\inst0|inst7~1_combout  & ((\inst2|inst16~combout ) # (!\inst1|inst7~1_combout ))) # (!\inst0|inst7~1_combout  & (\inst2|inst16~combout  & !\inst1|inst7~1_combout ))
+
+	.dataa(\inst0|inst7~1_combout ),
+	.datab(\inst2|inst16~combout ),
+	.datac(gnd),
+	.datad(\inst1|inst7~1_combout ),
+	.cin(gnd),
+	.combout(\inst2|inst19~combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst2|inst19 .lut_mask = 16'h88EE;
+defparam \inst2|inst19 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A2~input (
+	.i(A2),
+	.ibar(gnd),
+	.o(\A2~input_o ));
+// synopsys translate_off
+defparam \A2~input .bus_hold = "false";
+defparam \A2~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A10~input (
+	.i(A10),
+	.ibar(gnd),
+	.o(\A10~input_o ));
+// synopsys translate_off
+defparam \A10~input .bus_hold = "false";
+defparam \A10~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_io_obuf \out~output (
+	.i(\inst15~1_combout ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\out~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \out~output .bus_hold = "false";
+defparam \out~output .open_drain_output = "false";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A12~input (
+	.i(A12),
+	.ibar(gnd),
+	.o(\A12~input_o ));
+// synopsys translate_off
+defparam \A12~input .bus_hold = "false";
+defparam \A12~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A9~input (
+	.i(A9),
+	.ibar(gnd),
+	.o(\A9~input_o ));
+// synopsys translate_off
+defparam \A9~input .bus_hold = "false";
+defparam \A9~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A13~input (
+	.i(A13),
+	.ibar(gnd),
+	.o(\A13~input_o ));
+// synopsys translate_off
+defparam \A13~input .bus_hold = "false";
+defparam \A13~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst1|inst3~0 (
+// Equation(s):
+// \inst1|inst3~0_combout  = \A9~input_o  $ (\A13~input_o  $ (((\A8~input_o  & \A12~input_o ))))
+
+	.dataa(\A8~input_o ),
+	.datab(\A12~input_o ),
+	.datac(\A9~input_o ),
+	.datad(\A13~input_o ),
+	.cin(gnd),
+	.combout(\inst1|inst3~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst1|inst3~0 .lut_mask = 16'h8778;
+defparam \inst1|inst3~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A0~input (
+	.i(A0),
+	.ibar(gnd),
+	.o(\A0~input_o ));
+// synopsys translate_off
+defparam \A0~input .bus_hold = "false";
+defparam \A0~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A4~input (
+	.i(A4),
+	.ibar(gnd),
+	.o(\A4~input_o ));
+// synopsys translate_off
+defparam \A4~input .bus_hold = "false";
+defparam \A4~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst2|inst10~0 (
+// Equation(s):
+// \inst2|inst10~0_combout  = (\A8~input_o  & ((\A12~input_o ) # (\A0~input_o  $ (\A4~input_o )))) # (!\A8~input_o  & ((\A0~input_o  $ (\A4~input_o )) # (!\A12~input_o )))
+
+	.dataa(\A8~input_o ),
+	.datab(\A12~input_o ),
+	.datac(\A0~input_o ),
+	.datad(\A4~input_o ),
+	.cin(gnd),
+	.combout(\inst2|inst10~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst2|inst10~0 .lut_mask = 16'h9FF9;
+defparam \inst2|inst10~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst2|inst3 (
+// Equation(s):
+// \inst2|inst3~combout  = \inst0|inst3~0_combout  $ (\inst1|inst3~0_combout  $ (\inst2|inst10~0_combout ))
+
+	.dataa(\inst0|inst3~0_combout ),
+	.datab(\inst1|inst3~0_combout ),
+	.datac(\inst2|inst10~0_combout ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst2|inst3~combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst2|inst3 .lut_mask = 16'h9696;
+defparam \inst2|inst3 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A11~input (
+	.i(A11),
+	.ibar(gnd),
+	.o(\A11~input_o ));
+// synopsys translate_off
+defparam \A11~input .bus_hold = "false";
+defparam \A11~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A14~input (
+	.i(A14),
+	.ibar(gnd),
+	.o(\A14~input_o ));
+// synopsys translate_off
+defparam \A14~input .bus_hold = "false";
+defparam \A14~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A8~input (
+	.i(A8),
+	.ibar(gnd),
+	.o(\A8~input_o ));
+// synopsys translate_off
+defparam \A8~input .bus_hold = "false";
+defparam \A8~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst1|inst13~0 (
+// Equation(s):
+// \inst1|inst13~0_combout  = (\A9~input_o  & ((\A13~input_o ) # ((\A12~input_o  & \A8~input_o )))) # (!\A9~input_o  & (\A12~input_o  & (\A8~input_o  & \A13~input_o )))
+
+	.dataa(\A12~input_o ),
+	.datab(\A8~input_o ),
+	.datac(\A9~input_o ),
+	.datad(\A13~input_o ),
+	.cin(gnd),
+	.combout(\inst1|inst13~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst1|inst13~0 .lut_mask = 16'hF880;
+defparam \inst1|inst13~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst1|inst7~0 (
+// Equation(s):
+// \inst1|inst7~0_combout  = (\A10~input_o  & ((\A14~input_o ) # (\inst1|inst13~0_combout ))) # (!\A10~input_o  & (\A14~input_o  & \inst1|inst13~0_combout ))
+
+	.dataa(\A10~input_o ),
+	.datab(\A14~input_o ),
+	.datac(\inst1|inst13~0_combout ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst1|inst7~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst1|inst7~0 .lut_mask = 16'hE8E8;
+defparam \inst1|inst7~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst1|inst7~1 (
+// Equation(s):
+// \inst1|inst7~1_combout  = \A15~input_o  $ (\A11~input_o  $ (\inst1|inst7~0_combout ))
+
+	.dataa(\A15~input_o ),
+	.datab(\A11~input_o ),
+	.datac(\inst1|inst7~0_combout ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst1|inst7~1_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst1|inst7~1 .lut_mask = 16'h9696;
+defparam \inst1|inst7~1 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst2|inst13 (
+// Equation(s):
+// \inst2|inst13~combout  = (\inst0|inst3~0_combout  & ((\inst2|inst10~0_combout ) # (!\inst1|inst3~0_combout ))) # (!\inst0|inst3~0_combout  & (\inst2|inst10~0_combout  & !\inst1|inst3~0_combout ))
+
+	.dataa(\inst0|inst3~0_combout ),
+	.datab(\inst2|inst10~0_combout ),
+	.datac(gnd),
+	.datad(\inst1|inst3~0_combout ),
+	.cin(gnd),
+	.combout(\inst2|inst13~combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst2|inst13 .lut_mask = 16'h88EE;
+defparam \inst2|inst13 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst1|inst5~0 (
+// Equation(s):
+// \inst1|inst5~0_combout  = \A10~input_o  $ (\A14~input_o  $ (\inst1|inst13~0_combout ))
+
+	.dataa(\A10~input_o ),
+	.datab(\A14~input_o ),
+	.datac(\inst1|inst13~0_combout ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst1|inst5~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst1|inst5~0 .lut_mask = 16'h9696;
+defparam \inst1|inst5~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst2|inst16 (
+// Equation(s):
+// \inst2|inst16~combout  = (\inst0|inst5~0_combout  & ((\inst2|inst13~combout ) # (!\inst1|inst5~0_combout ))) # (!\inst0|inst5~0_combout  & (\inst2|inst13~combout  & !\inst1|inst5~0_combout ))
+
+	.dataa(\inst0|inst5~0_combout ),
+	.datab(\inst2|inst13~combout ),
+	.datac(gnd),
+	.datad(\inst1|inst5~0_combout ),
+	.cin(gnd),
+	.combout(\inst2|inst16~combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst2|inst16 .lut_mask = 16'h88EE;
+defparam \inst2|inst16 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst2|inst7 (
+// Equation(s):
+// \inst2|inst7~combout  = \inst0|inst7~1_combout  $ (\inst1|inst7~1_combout  $ (\inst2|inst16~combout ))
+
+	.dataa(\inst0|inst7~1_combout ),
+	.datab(\inst1|inst7~1_combout ),
+	.datac(\inst2|inst16~combout ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst2|inst7~combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst2|inst7 .lut_mask = 16'h9696;
+defparam \inst2|inst7 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst2|inst~0 (
+// Equation(s):
+// \inst2|inst~0_combout  = \A0~input_o  $ (\A4~input_o  $ (\A8~input_o  $ (\A12~input_o )))
+
+	.dataa(\A0~input_o ),
+	.datab(\A4~input_o ),
+	.datac(\A8~input_o ),
+	.datad(\A12~input_o ),
+	.cin(gnd),
+	.combout(\inst2|inst~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst2|inst~0 .lut_mask = 16'h6996;
+defparam \inst2|inst~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst15~0 (
+// Equation(s):
+// \inst15~0_combout  = (\inst2|inst5~2_combout  & ((\inst2|inst3~combout  & (\inst2|inst7~combout  & !\inst2|inst~0_combout )) # (!\inst2|inst3~combout  & (!\inst2|inst7~combout  & \inst2|inst~0_combout ))))
+
+	.dataa(\inst2|inst5~2_combout ),
+	.datab(\inst2|inst3~combout ),
+	.datac(\inst2|inst7~combout ),
+	.datad(\inst2|inst~0_combout ),
+	.cin(gnd),
+	.combout(\inst15~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst15~0 .lut_mask = 16'h0280;
+defparam \inst15~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A3~input (
+	.i(A3),
+	.ibar(gnd),
+	.o(\A3~input_o ));
+// synopsys translate_off
+defparam \A3~input .bus_hold = "false";
+defparam \A3~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A6~input (
+	.i(A6),
+	.ibar(gnd),
+	.o(\A6~input_o ));
+// synopsys translate_off
+defparam \A6~input .bus_hold = "false";
+defparam \A6~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A1~input (
+	.i(A1),
+	.ibar(gnd),
+	.o(\A1~input_o ));
+// synopsys translate_off
+defparam \A1~input .bus_hold = "false";
+defparam \A1~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A5~input (
+	.i(A5),
+	.ibar(gnd),
+	.o(\A5~input_o ));
+// synopsys translate_off
+defparam \A5~input .bus_hold = "false";
+defparam \A5~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst0|inst13~0 (
+// Equation(s):
+// \inst0|inst13~0_combout  = (\A1~input_o  & ((\A5~input_o ) # ((\A4~input_o  & \A0~input_o )))) # (!\A1~input_o  & (\A4~input_o  & (\A0~input_o  & \A5~input_o )))
+
+	.dataa(\A4~input_o ),
+	.datab(\A0~input_o ),
+	.datac(\A1~input_o ),
+	.datad(\A5~input_o ),
+	.cin(gnd),
+	.combout(\inst0|inst13~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst0|inst13~0 .lut_mask = 16'hF880;
+defparam \inst0|inst13~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst0|inst7~0 (
+// Equation(s):
+// \inst0|inst7~0_combout  = (\A2~input_o  & ((\A6~input_o ) # (\inst0|inst13~0_combout ))) # (!\A2~input_o  & (\A6~input_o  & \inst0|inst13~0_combout ))
+
+	.dataa(\A2~input_o ),
+	.datab(\A6~input_o ),
+	.datac(\inst0|inst13~0_combout ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst0|inst7~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst0|inst7~0 .lut_mask = 16'hE8E8;
+defparam \inst0|inst7~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst0|inst7~1 (
+// Equation(s):
+// \inst0|inst7~1_combout  = \A7~input_o  $ (\A3~input_o  $ (\inst0|inst7~0_combout ))
+
+	.dataa(\A7~input_o ),
+	.datab(\A3~input_o ),
+	.datac(\inst0|inst7~0_combout ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst0|inst7~1_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst0|inst7~1 .lut_mask = 16'h9696;
+defparam \inst0|inst7~1 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst19~0 (
+// Equation(s):
+// \inst19~0_combout  = (\inst2|inst3~combout  & (\inst0|inst7~1_combout  $ (\inst1|inst7~1_combout  $ (\inst2|inst16~combout ))))
+
+	.dataa(\inst2|inst3~combout ),
+	.datab(\inst0|inst7~1_combout ),
+	.datac(\inst1|inst7~1_combout ),
+	.datad(\inst2|inst16~combout ),
+	.cin(gnd),
+	.combout(\inst19~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst19~0 .lut_mask = 16'h8228;
+defparam \inst19~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst0|inst5~0 (
+// Equation(s):
+// \inst0|inst5~0_combout  = \A2~input_o  $ (\A6~input_o  $ (\inst0|inst13~0_combout ))
+
+	.dataa(\A2~input_o ),
+	.datab(\A6~input_o ),
+	.datac(\inst0|inst13~0_combout ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst0|inst5~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst0|inst5~0 .lut_mask = 16'h9696;
+defparam \inst0|inst5~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst19~1 (
+// Equation(s):
+// \inst19~1_combout  = (\inst2|inst~0_combout  & (\inst0|inst5~0_combout  $ (\inst1|inst5~0_combout  $ (!\inst2|inst13~combout ))))
+
+	.dataa(\inst2|inst~0_combout ),
+	.datab(\inst0|inst5~0_combout ),
+	.datac(\inst1|inst5~0_combout ),
+	.datad(\inst2|inst13~combout ),
+	.cin(gnd),
+	.combout(\inst19~1_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst19~1 .lut_mask = 16'h2882;
+defparam \inst19~1 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A15~input (
+	.i(A15),
+	.ibar(gnd),
+	.o(\A15~input_o ));
+// synopsys translate_off
+defparam \A15~input .bus_hold = "false";
+defparam \A15~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst1|inst19~0 (
+// Equation(s):
+// \inst1|inst19~0_combout  = (\A11~input_o  & ((\A15~input_o ) # (\inst1|inst7~0_combout ))) # (!\A11~input_o  & (\A15~input_o  & \inst1|inst7~0_combout ))
+
+	.dataa(\A11~input_o ),
+	.datab(\A15~input_o ),
+	.datac(\inst1|inst7~0_combout ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst1|inst19~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst1|inst19~0 .lut_mask = 16'hE8E8;
+defparam \inst1|inst19~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_io_ibuf \A7~input (
+	.i(A7),
+	.ibar(gnd),
+	.o(\A7~input_o ));
+// synopsys translate_off
+defparam \A7~input .bus_hold = "false";
+defparam \A7~input .simulate_z_as = "z";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst0|inst19~0 (
+// Equation(s):
+// \inst0|inst19~0_combout  = (\A3~input_o  & ((\A7~input_o ) # (\inst0|inst7~0_combout ))) # (!\A3~input_o  & (\A7~input_o  & \inst0|inst7~0_combout ))
+
+	.dataa(\A3~input_o ),
+	.datab(\A7~input_o ),
+	.datac(\inst0|inst7~0_combout ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst0|inst19~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst0|inst19~0 .lut_mask = 16'hE8E8;
+defparam \inst0|inst19~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb inst12(
+// Equation(s):
+// \inst12~combout  = \inst2|inst19~combout  $ (\inst1|inst19~0_combout  $ (\inst0|inst19~0_combout ))
+
+	.dataa(\inst2|inst19~combout ),
+	.datab(\inst1|inst19~0_combout ),
+	.datac(\inst0|inst19~0_combout ),
+	.datad(gnd),
+	.cin(gnd),
+	.combout(\inst12~combout ),
+	.cout());
+// synopsys translate_off
+defparam inst12.lut_mask = 16'h9696;
+defparam inst12.sum_lutc_input = "datac";
+// synopsys translate_on
+
+cycloneiv_lcell_comb \inst15~1 (
+// Equation(s):
+// \inst15~1_combout  = (\inst12~combout  & (\inst15~0_combout )) # (!\inst12~combout  & (((\inst19~0_combout  & \inst19~1_combout ))))
+
+	.dataa(\inst15~0_combout ),
+	.datab(\inst19~0_combout ),
+	.datac(\inst19~1_combout ),
+	.datad(\inst12~combout ),
+	.cin(gnd),
+	.combout(\inst15~1_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst15~1 .lut_mask = 16'hAAC0;
+defparam \inst15~1 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+assign out = \out~output_o ;
+
+endmodule

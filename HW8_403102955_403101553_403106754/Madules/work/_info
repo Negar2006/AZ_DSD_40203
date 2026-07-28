@@ -1,0 +1,145 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\13.0sp1
+vConjugate_Complex
+Z1 I``Xll34kPn4K]e6E=86hO0
+Z2 VjVR6`_7hgD8k@bZOb5<Tg0
+Z3 dC:\altera\13.0sp1
+Z4 w1782656361
+Z5 8C:/altera/13.0sp1/Conjugate_Complex.v
+Z6 FC:/altera/13.0sp1/Conjugate_Complex.v
+L0 3
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+Z9 n@conjugate_@complex
+!i10b 1
+Z10 !s100 8>cEUB28=fW^hWcaGSZFg3
+!s85 0
+Z11 !s108 1782656421.908000
+Z12 !s107 C:/altera/13.0sp1/Conjugate_Complex.v|
+Z13 !s90 -reportprogress|300|-work|work|C:/altera/13.0sp1/Conjugate_Complex.v|
+!s101 -O0
+vSignedAddSub
+Z14 !s100 6cZNz;FcYgkn18JC1ieP72
+Z15 Ind6676hY67gjYKFC]?5<=0
+Z16 V`BKdJ<Xie>4Q7ZjJ3YQ2L0
+R3
+Z17 w1782640534
+Z18 8C:/altera/13.0sp1/SignedAddSub.v
+Z19 FC:/altera/13.0sp1/SignedAddSub.v
+L0 3
+R7
+r1
+31
+Z20 !s90 -reportprogress|300|-work|work|C:/altera/13.0sp1/SignedAddSub.v|
+R8
+Z21 n@signed@add@sub
+Z22 !s108 1782640571.990000
+Z23 !s107 C:/altera/13.0sp1/SignedAddSub.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vSignedMultiplier
+Z24 I4RVD2KL?]HP=d8EbJYTcZ3
+Z25 Ve_V:3^d30n_b9GP:T>XP>1
+R3
+Z26 w1782654956
+Z27 8C:/altera/13.0sp1/SignedMultiplier.v
+Z28 FC:/altera/13.0sp1/SignedMultiplier.v
+L0 1
+R7
+r1
+31
+R8
+Z29 n@signed@multiplier
+Z30 !s100 TGN83Oid@^a5A9Y3YAU<J1
+Z31 !s108 1782655006.300000
+Z32 !s107 C:/altera/13.0sp1/SignedMultiplier.v|
+Z33 !s90 -reportprogress|300|-work|work|C:/altera/13.0sp1/SignedMultiplier.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vtb_Conjugate_Complex
+!i10b 1
+!s100 IVeOM2c_^Z2jZ8Nl=bJ1m2
+IWgoZhogPmUN<a=1;RT8;Z3
+VV>l4lk8hA;L=gPnQFPYD11
+R3
+w1782656346
+8C:/altera/13.0sp1/tb_Conjugate_Complex.v
+FC:/altera/13.0sp1/tb_Conjugate_Complex.v
+L0 3
+R7
+r1
+!s85 0
+31
+!s108 1782656421.996000
+!s107 C:/altera/13.0sp1/tb_Conjugate_Complex.v|
+!s90 -reportprogress|300|-work|work|C:/altera/13.0sp1/tb_Conjugate_Complex.v|
+!s101 -O0
+R8
+ntb_@conjugate_@complex
+vtb_SignedAddSub
+Z34 I?`WWhdW4Wd0]RGVjOGG;B1
+Z35 VDTSL:M=go^J>@R[[6IWAH3
+R3
+Z36 w1782639851
+Z37 8C:/altera/13.0sp1/tb_SignedAddSub.v
+Z38 FC:/altera/13.0sp1/tb_SignedAddSub.v
+L0 3
+R7
+r1
+31
+R8
+Z39 ntb_@signed@add@sub
+Z40 !s100 `m]O2N?QV>j7:NI;SC;H13
+Z41 !s108 1782639885.194000
+Z42 !s107 C:/altera/13.0sp1/tb_SignedAddSub.v|
+Z43 !s90 -reportprogress|300|-work|work|C:/altera/13.0sp1/tb_SignedAddSub.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vtb_SignedAddSub_Parametric
+Z44 I2a`9SZYTV<oiMT9Jh8lio0
+Z45 VPNi_776eEKnXQZ2]OGk;G1
+R3
+Z46 w1782640514
+Z47 8C:/altera/13.0sp1/tb_SignedAddSub_Parametric.v
+Z48 FC:/altera/13.0sp1/tb_SignedAddSub_Parametric.v
+L0 3
+R7
+r1
+31
+R8
+Z49 ntb_@signed@add@sub_@parametric
+Z50 !s100 L;C=RIeelIRn9?>J2BVzl3
+Z51 !s108 1782640572.056000
+Z52 !s107 C:/altera/13.0sp1/tb_SignedAddSub_Parametric.v|
+Z53 !s90 -reportprogress|300|-work|work|C:/altera/13.0sp1/tb_SignedAddSub_Parametric.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vtb_SignedMultiplier
+Z54 I>?_07;I[ogLDHmB>Y>Kg=3
+Z55 VX[h__0YgP]5Md58T8=YKb0
+R3
+Z56 w1782654944
+Z57 8C:/altera/13.0sp1/tb_SignedMultiplier.v
+Z58 FC:/altera/13.0sp1/tb_SignedMultiplier.v
+L0 3
+R7
+r1
+31
+R8
+Z59 ntb_@signed@multiplier
+Z60 !s100 :h`6:Q4jY^4H9:;>_jM9P2
+Z61 !s108 1782655006.376000
+Z62 !s107 C:/altera/13.0sp1/tb_SignedMultiplier.v|
+Z63 !s90 -reportprogress|300|-work|work|C:/altera/13.0sp1/tb_SignedMultiplier.v|
+!i10b 1
+!s85 0
+!s101 -O0

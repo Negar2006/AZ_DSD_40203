@@ -1,0 +1,124 @@
+|main_project
+out <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+A0 => FullAdder:inst.A0
+B0 => FullAdder:inst.B0
+A1 => FullAdder:inst.A1
+B1 => FullAdder:inst.B1
+A2 => FullAdder:inst.A2
+B2 => FullAdder:inst.B2
+A3 => FullAdder:inst.A3
+B3 => FullAdder:inst.B3
+A4 => FullAdder:inst5.A0
+B4 => FullAdder:inst5.B0
+A5 => FullAdder:inst5.A1
+B5 => FullAdder:inst5.B1
+A6 => FullAdder:inst5.A2
+B6 => FullAdder:inst5.B2
+A7 => FullAdder:inst5.A3
+B7 => FullAdder:inst5.B3
+
+
+|main_project|FullAdder:inst8
+S0 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+A0 => inst.IN0
+A0 => inst9.IN1
+B0 => inst.IN1
+B0 => inst9.IN0
+Cin => inst1.IN1
+Cin => inst8.IN1
+S1 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A1 => inst2.IN0
+A1 => inst12.IN1
+B1 => inst2.IN1
+B1 => inst12.IN0
+S2 <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+A2 => inst4.IN0
+A2 => inst15.IN1
+B2 => inst4.IN1
+B2 => inst15.IN0
+S3 <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+A3 => inst6.IN0
+A3 => inst18.IN1
+B3 => inst6.IN1
+B3 => inst18.IN0
+Cout <= inst19.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main_project|FullAdder:inst6
+S0 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+A0 => inst.IN0
+A0 => inst9.IN1
+B0 => inst.IN1
+B0 => inst9.IN0
+Cin => inst1.IN1
+Cin => inst8.IN1
+S1 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A1 => inst2.IN0
+A1 => inst12.IN1
+B1 => inst2.IN1
+B1 => inst12.IN0
+S2 <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+A2 => inst4.IN0
+A2 => inst15.IN1
+B2 => inst4.IN1
+B2 => inst15.IN0
+S3 <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+A3 => inst6.IN0
+A3 => inst18.IN1
+B3 => inst6.IN1
+B3 => inst18.IN0
+Cout <= inst19.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main_project|FullAdder:inst
+S0 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+A0 => inst.IN0
+A0 => inst9.IN1
+B0 => inst.IN1
+B0 => inst9.IN0
+Cin => inst1.IN1
+Cin => inst8.IN1
+S1 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A1 => inst2.IN0
+A1 => inst12.IN1
+B1 => inst2.IN1
+B1 => inst12.IN0
+S2 <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+A2 => inst4.IN0
+A2 => inst15.IN1
+B2 => inst4.IN1
+B2 => inst15.IN0
+S3 <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+A3 => inst6.IN0
+A3 => inst18.IN1
+B3 => inst6.IN1
+B3 => inst18.IN0
+Cout <= inst19.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|main_project|FullAdder:inst5
+S0 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+A0 => inst.IN0
+A0 => inst9.IN1
+B0 => inst.IN1
+B0 => inst9.IN0
+Cin => inst1.IN1
+Cin => inst8.IN1
+S1 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A1 => inst2.IN0
+A1 => inst12.IN1
+B1 => inst2.IN1
+B1 => inst12.IN0
+S2 <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+A2 => inst4.IN0
+A2 => inst15.IN1
+B2 => inst4.IN1
+B2 => inst15.IN0
+S3 <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+A3 => inst6.IN0
+A3 => inst18.IN1
+B3 => inst6.IN1
+B3 => inst18.IN0
+Cout <= inst19.DB_MAX_OUTPUT_PORT_TYPE
+
+

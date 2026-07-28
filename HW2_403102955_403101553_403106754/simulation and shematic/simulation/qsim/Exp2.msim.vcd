@@ -1,0 +1,323 @@
+$comment
+	File created using the following command:
+		vcd file Exp2.msim.vcd -direction
+$end
+$date
+	Mon May 04 02:03:17 2026
+$end
+$version
+	ModelSim Version 10.1d
+$end
+$timescale
+	1ps
+$end
+$scope module Final_vlg_vec_tst $end
+$var reg 1 ! Clear $end
+$var reg 1 " Clock $end
+$var reg 1 # Ent $end
+$var reg 1 $ IN $end
+$var reg 1 % OUT $end
+$var reg 1 & T $end
+$var wire 1 ' Close $end
+$var wire 1 ( Open $end
+$var wire 1 ) Q [3] $end
+$var wire 1 * Q [2] $end
+$var wire 1 + Q [1] $end
+$var wire 1 , Q [0] $end
+$var wire 1 - sampler $end
+$scope module i1 $end
+$var wire 1 . gnd $end
+$var wire 1 / vcc $end
+$var wire 1 0 unknown $end
+$var tri1 1 1 devclrn $end
+$var tri1 1 2 devpor $end
+$var tri1 1 3 devoe $end
+$var wire 1 4 Close~output_o $end
+$var wire 1 5 Q[3]~output_o $end
+$var wire 1 6 Q[2]~output_o $end
+$var wire 1 7 Q[1]~output_o $end
+$var wire 1 8 Q[0]~output_o $end
+$var wire 1 9 Open~output_o $end
+$var wire 1 : Clock~input_o $end
+$var wire 1 ; Clock~inputclkctrl_outclk $end
+$var wire 1 < OUT~input_o $end
+$var wire 1 = IN~input_o $end
+$var wire 1 > inst|inst7~0_combout $end
+$var wire 1 ? Clear~input_o $end
+$var wire 1 @ Clear~inputclkctrl_outclk $end
+$var wire 1 A inst|inst7~q $end
+$var wire 1 B inst|inst8~0_combout $end
+$var wire 1 C inst|inst8~1_combout $end
+$var wire 1 D inst|inst8~q $end
+$var wire 1 E inst|inst23~0_combout $end
+$var wire 1 F inst|inst9~0_combout $end
+$var wire 1 G inst|inst9~q $end
+$var wire 1 H inst9~combout $end
+$var wire 1 I inst10~combout $end
+$var wire 1 J inst|inst~0_combout $end
+$var wire 1 K inst|inst~q $end
+$var wire 1 L inst8~0_combout $end
+$var wire 1 M Ent~input_o $end
+$var wire 1 N T~input_o $end
+$var wire 1 O inst14~0_combout $end
+$var wire 1 P inst14~1_combout $end
+$var wire 1 Q inst14~q $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+1!
+0"
+0#
+0$
+0%
+0&
+1'
+0(
+0,
+0+
+0*
+0)
+x-
+0.
+1/
+x0
+11
+12
+13
+14
+05
+06
+07
+08
+09
+0:
+0;
+0<
+0=
+0>
+1?
+1@
+0A
+1B
+0C
+0D
+1E
+0F
+0G
+0H
+0I
+0J
+0K
+0L
+0M
+0N
+0O
+0P
+0Q
+$end
+#45000
+1"
+1:
+1;
+0-
+#90000
+1#
+0"
+1M
+0:
+0;
+1-
+#135000
+1"
+1:
+1;
+0-
+#180000
+1$
+0"
+1=
+0:
+0;
+1-
+1I
+0E
+0B
+1J
+#225000
+1"
+1:
+1;
+0-
+1K
+1L
+0J
+1>
+18
+1,
+04
+0'
+#270000
+0$
+0"
+0=
+0:
+0;
+1-
+0I
+0>
+1J
+#315000
+1"
+1:
+1;
+0-
+#360000
+1$
+0"
+1=
+0:
+0;
+1-
+1I
+0J
+1>
+#405000
+1"
+1:
+1;
+0-
+0K
+1A
+1J
+08
+17
+0,
+1+
+#450000
+0#
+0$
+0"
+0M
+0=
+0:
+0;
+1-
+0I
+0>
+0J
+1>
+#490000
+1&
+1N
+0-
+#495000
+1"
+1:
+1;
+1-
+#540000
+1%
+0"
+1<
+0:
+0;
+0-
+1I
+1J
+0>
+#560000
+0&
+0N
+1-
+#585000
+1"
+1:
+1;
+0-
+1K
+0A
+0J
+18
+07
+1,
+0+
+#630000
+0%
+1&
+0"
+0<
+1N
+0:
+0;
+1-
+0I
+1J
+#675000
+1"
+1:
+1;
+0-
+#700000
+0&
+0N
+1-
+#720000
+0"
+0:
+0;
+0-
+#765000
+1"
+1:
+1;
+1-
+#770000
+1&
+1N
+0-
+#810000
+0"
+0:
+0;
+1-
+#840000
+0&
+0N
+0-
+#855000
+1"
+1:
+1;
+1-
+#900000
+0"
+0:
+0;
+0-
+#910000
+1&
+1N
+1-
+#945000
+1"
+1:
+1;
+0-
+#980000
+0&
+0N
+1-
+#990000
+1#
+1%
+0"
+1M
+1<
+0:
+0;
+0-
+1I
+0J
+#1000000

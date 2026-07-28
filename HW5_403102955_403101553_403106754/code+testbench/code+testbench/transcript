@@ -1,0 +1,30 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+project open C:/altera/13.0sp1/booth
+# Loading project booth
+# Compile of booth.v was successful.
+# Compile of datapath.v was successful.
+# Compile of controlUnit.v was successful.
+# Compile of tb.v was successful.
+# 4 compiles, 0 failed with no errors. 
+vsim -gui work.tb
+# vsim -gui work.tb 
+# Loading work.tb
+# Loading work.Booth_MUL
+# Loading work.Control_Unit
+# Loading work.Datapath
+run -all
+# a =  -4, b =  -6, result =   24
+# a =   7, b =   5, result =   35
+# Break in Module tb at C:/altera/13.0sp1/tb.v line 50
+add wave -position insertpoint sim:/tb/*
+vsim -gui work.tb
+# vsim -gui work.tb 
+# Loading work.tb
+# Loading work.Booth_MUL
+# Loading work.Control_Unit
+# Loading work.Datapath
+add wave -position insertpoint sim:/tb/*
+run -all
+# a =  -4, b =  -6, result =   24
+# a =   7, b =   5, result =   35
+# Break in Module tb at C:/altera/13.0sp1/tb.v line 50

@@ -1,0 +1,40 @@
+library verilog;
+use verilog.vl_types.all;
+entity ComplexComputer is
+    port(
+        clk             : in     vl_logic;
+        rstN            : in     vl_logic;
+        pc_out          : out    vl_logic_vector(4 downto 0);
+        instruction_out : out    vl_logic_vector(31 downto 0);
+        opcode_out      : out    vl_logic_vector(2 downto 0);
+        r1_real         : out    vl_logic_vector(15 downto 0);
+        r1_imag         : out    vl_logic_vector(15 downto 0);
+        r2_real         : out    vl_logic_vector(15 downto 0);
+        r2_imag         : out    vl_logic_vector(15 downto 0);
+        r3_real         : out    vl_logic_vector(15 downto 0);
+        r3_imag         : out    vl_logic_vector(15 downto 0);
+        r4_real         : out    vl_logic_vector(15 downto 0);
+        r4_imag         : out    vl_logic_vector(15 downto 0);
+        r5_real         : out    vl_logic_vector(15 downto 0);
+        r5_imag         : out    vl_logic_vector(15 downto 0);
+        r6_real         : out    vl_logic_vector(15 downto 0);
+        r6_imag         : out    vl_logic_vector(15 downto 0);
+        r7_real         : out    vl_logic_vector(15 downto 0);
+        r7_imag         : out    vl_logic_vector(15 downto 0);
+        r8_real         : out    vl_logic_vector(15 downto 0);
+        r8_imag         : out    vl_logic_vector(15 downto 0);
+        r9_real         : out    vl_logic_vector(15 downto 0);
+        r9_imag         : out    vl_logic_vector(15 downto 0);
+        halted          : out    vl_logic;
+        state_out       : out    vl_logic_vector(2 downto 0);
+        alu_valid_out   : out    vl_logic;
+        alu_overflow_out: out    vl_logic;
+        alu_zero_out    : out    vl_logic;
+        alu_neg_real_out: out    vl_logic;
+        alu_neg_imag_out: out    vl_logic;
+        write_enable_out: out    vl_logic;
+        write_addr_out  : out    vl_logic_vector(4 downto 0);
+        write_real_out  : out    vl_logic_vector(15 downto 0);
+        write_imag_out  : out    vl_logic_vector(15 downto 0)
+    );
+end ComplexComputer;

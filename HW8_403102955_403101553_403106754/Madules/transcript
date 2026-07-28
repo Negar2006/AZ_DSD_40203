@@ -1,0 +1,196 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+project open C:/Users/user1/Downloads/Code/ALU
+# Loading project ALU
+# Compile of SignedAddSub.v was successful.
+# Compile of SignedMultiplier.v was successful.
+# Compile of Conjugate_Complex.v was successful.
+# Compile of ComplexALU.v was successful.
+# Compile of InstructionMemory.v was successful.
+# Compile of ComplexRegisterFile.v was successful.
+# Compile of ComplexComputer.v was successful.
+# Compile of Tester.v was successful.
+# 8 compiles, 0 failed with no errors. 
+vsim -gui work.Tester
+# vsim -gui work.Tester 
+# Loading work.Tester
+# Loading work.ComplexComputer
+# Loading work.InstructionMemory
+# Loading work.ComplexRegisterFile
+# Loading work.ComplexALU
+# Loading work.SignedAddSub
+# Loading work.SignedMultiplier
+# Loading work.Conjugate_Complex
+# ** Warning: (vsim-8607) C:/Users/user1/Downloads/Code/ComplexALU.v(176): Non-positive replication multiplier inside concat. Replication will be ignored.
+# 
+add wave -position insertpoint sim:/Tester/*
+run -all
+# time=0 | state=0 | pc= 0 | op=5 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 0 | wr_data=     0+     0i | R3=     0+     0i | R4=     0+     0i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=25000 | state=1 | pc= 0 | op=5 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 0 | wr_data=     0+     0i | R3=     0+     0i | R4=     0+     0i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=35000 | state=2 | pc= 0 | op=0 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 0 | wr_data=     0+     0i | R3=     0+     0i | R4=     0+     0i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=45000 | state=3 | pc= 0 | op=0 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 0 | wr_data=     0+     0i | R3=     0+     0i | R4=     0+     0i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=85000 | state=3 | pc= 0 | op=0 | vld=1 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 0 | wr_data=     0+     0i | R3=     0+     0i | R4=     0+     0i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=95000 | state=4 | pc= 0 | op=0 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 0 | wr_data=     0+     0i | R3=     0+     0i | R4=     0+     0i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=105000 | state=0 | pc= 1 | op=0 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=1 | wr_addr= 3 | wr_data=     4+    -2i | R3=     0+     0i | R4=     0+     0i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=115000 | state=1 | pc= 1 | op=0 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 3 | wr_data=     4+    -2i | R3=     4+    -2i | R4=     0+     0i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=125000 | state=2 | pc= 1 | op=1 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 3 | wr_data=     4+    -2i | R3=     4+    -2i | R4=     0+     0i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=135000 | state=3 | pc= 1 | op=1 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 3 | wr_data=     4+    -2i | R3=     4+    -2i | R4=     0+     0i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=175000 | state=3 | pc= 1 | op=1 | vld=1 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 3 | wr_data=     4+    -2i | R3=     4+    -2i | R4=     0+     0i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=185000 | state=4 | pc= 1 | op=1 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 3 | wr_data=     4+    -2i | R3=     4+    -2i | R4=     0+     0i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=195000 | state=0 | pc= 2 | op=1 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=1 | wr_addr= 4 | wr_data=     2+     6i | R3=     4+    -2i | R4=     0+     0i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=205000 | state=1 | pc= 2 | op=1 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 4 | wr_data=     2+     6i | R3=     4+    -2i | R4=     2+     6i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=215000 | state=2 | pc= 2 | op=2 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 4 | wr_data=     2+     6i | R3=     4+    -2i | R4=     2+     6i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=225000 | state=3 | pc= 2 | op=2 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 4 | wr_data=     2+     6i | R3=     4+    -2i | R4=     2+     6i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=305000 | state=3 | pc= 2 | op=2 | vld=1 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 4 | wr_data=     2+     6i | R3=     4+    -2i | R4=     2+     6i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=315000 | state=4 | pc= 2 | op=2 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 4 | wr_data=     2+     6i | R3=     4+    -2i | R4=     2+     6i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=325000 | state=0 | pc= 3 | op=2 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=1 | wr_addr= 5 | wr_data=    11+   -10i | R3=     4+    -2i | R4=     2+     6i | R5=     0+     0i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=335000 | state=1 | pc= 3 | op=2 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 5 | wr_data=    11+   -10i | R3=     4+    -2i | R4=     2+     6i | R5=    11+   -10i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=345000 | state=2 | pc= 3 | op=4 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 5 | wr_data=    11+   -10i | R3=     4+    -2i | R4=     2+     6i | R5=    11+   -10i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=355000 | state=3 | pc= 3 | op=4 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 5 | wr_data=    11+   -10i | R3=     4+    -2i | R4=     2+     6i | R5=    11+   -10i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=405000 | state=3 | pc= 3 | op=4 | vld=1 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 5 | wr_data=    11+   -10i | R3=     4+    -2i | R4=     2+     6i | R5=    11+   -10i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=415000 | state=4 | pc= 3 | op=4 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 5 | wr_data=    11+   -10i | R3=     4+    -2i | R4=     2+     6i | R5=    11+   -10i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=425000 | state=0 | pc= 4 | op=4 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=1 | wr_addr= 9 | wr_data=    13+     0i | R3=     4+    -2i | R4=     2+     6i | R5=    11+   -10i | R8=     0+     0i | R9=     0+     0i | halted=0
+# time=435000 | state=1 | pc= 4 | op=4 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 9 | wr_data=    13+     0i | R3=     4+    -2i | R4=     2+     6i | R5=    11+   -10i | R8=     0+     0i | R9=    13+     0i | halted=0
+# time=445000 | state=2 | pc= 4 | op=3 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 9 | wr_data=    13+     0i | R3=     4+    -2i | R4=     2+     6i | R5=    11+   -10i | R8=     0+     0i | R9=    13+     0i | halted=0
+# time=455000 | state=3 | pc= 4 | op=3 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 9 | wr_data=    13+     0i | R3=     4+    -2i | R4=     2+     6i | R5=    11+   -10i | R8=     0+     0i | R9=    13+     0i | halted=0
+# time=485000 | state=3 | pc= 4 | op=3 | vld=1 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 9 | wr_data=    13+     0i | R3=     4+    -2i | R4=     2+     6i | R5=    11+   -10i | R8=     0+     0i | R9=    13+     0i | halted=0
+# time=495000 | state=4 | pc= 4 | op=3 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 9 | wr_data=    13+     0i | R3=     4+    -2i | R4=     2+     6i | R5=    11+   -10i | R8=     0+     0i | R9=    13+     0i | halted=0
+# time=505000 | state=0 | pc= 5 | op=3 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=1 | wr_addr=10 | wr_data=     1+     4i | R3=     4+    -2i | R4=     2+     6i | R5=    11+   -10i | R8=     0+     0i | R9=    13+     0i | halted=0
+# time=515000 | state=1 | pc= 5 | op=3 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr=10 | wr_data=     1+     4i | R3=     4+    -2i | R4=     2+     6i | R5=    11+   -10i | R8=     0+     0i | R9=    13+     0i | halted=0
+# time=525000 | state=5 | pc= 5 | op=7 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr=10 | wr_data=     1+     4i | R3=     4+    -2i | R4=     2+     6i | R5=    11+   -10i | R8=     0+     0i | R9=    13+     0i | halted=1
+# 
+# Final register values:
+# R3 = 4 + (-2)i
+# R4 = 2 + (6)i
+# R5 = 11 + (-10)i
+# R8 = 0 + (0)i
+# R9 = 13 + (0)i
+# Break in Module Tester at C:/Users/user1/Downloads/Code/Tester.v line 90
+# Compile of SignedAddSub.v was successful.
+# Compile of SignedMultiplier.v was successful.
+# Compile of Conjugate_Complex.v was successful.
+# Compile of ComplexALU.v was successful.
+# Compile of InstructionMemory.v was successful.
+# Compile of ComplexRegisterFile.v was successful.
+# Compile of ComplexComputer.v was successful.
+# Compile of Tester.v was successful.
+# 8 compiles, 0 failed with no errors. 
+vsim -gui work.Tester
+# vsim -gui work.Tester 
+# Loading work.Tester
+# Loading work.ComplexComputer
+# Loading work.InstructionMemory
+# Loading work.ComplexRegisterFile
+# Loading work.ComplexALU
+# Loading work.SignedAddSub
+# Loading work.SignedMultiplier
+# Loading work.Conjugate_Complex
+# ** Warning: (vsim-8607) C:/Users/user1/Downloads/Code/ComplexALU.v(176): Non-positive replication multiplier inside concat. Replication will be ignored.
+# 
+add wave -position insertpoint sim:/Tester/*
+run -all
+# time=0 | state=0 | pc= 0 | op=5 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 0 | wr_data=(     0,     0) | R3=(     0,     0) | R4=(     0,     0) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=25000 | state=1 | pc= 0 | op=5 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 0 | wr_data=(     0,     0) | R3=(     0,     0) | R4=(     0,     0) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=35000 | state=2 | pc= 0 | op=0 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 0 | wr_data=(     0,     0) | R3=(     0,     0) | R4=(     0,     0) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=45000 | state=3 | pc= 0 | op=0 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 0 | wr_data=(     0,     0) | R3=(     0,     0) | R4=(     0,     0) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=85000 | state=3 | pc= 0 | op=0 | vld=1 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 0 | wr_data=(     0,     0) | R3=(     0,     0) | R4=(     0,     0) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=95000 | state=4 | pc= 0 | op=0 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 0 | wr_data=(     0,     0) | R3=(     0,     0) | R4=(     0,     0) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=105000 | state=0 | pc= 1 | op=0 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=1 | wr_addr= 3 | wr_data=(     4,    -2) | R3=(     0,     0) | R4=(     0,     0) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=115000 | state=1 | pc= 1 | op=0 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 3 | wr_data=(     4,    -2) | R3=(     4,    -2) | R4=(     0,     0) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=125000 | state=2 | pc= 1 | op=1 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 3 | wr_data=(     4,    -2) | R3=(     4,    -2) | R4=(     0,     0) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=135000 | state=3 | pc= 1 | op=1 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 3 | wr_data=(     4,    -2) | R3=(     4,    -2) | R4=(     0,     0) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=175000 | state=3 | pc= 1 | op=1 | vld=1 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 3 | wr_data=(     4,    -2) | R3=(     4,    -2) | R4=(     0,     0) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=185000 | state=4 | pc= 1 | op=1 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 3 | wr_data=(     4,    -2) | R3=(     4,    -2) | R4=(     0,     0) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=195000 | state=0 | pc= 2 | op=1 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=1 | wr_addr= 4 | wr_data=(     2,     6) | R3=(     4,    -2) | R4=(     0,     0) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=205000 | state=1 | pc= 2 | op=1 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 4 | wr_data=(     2,     6) | R3=(     4,    -2) | R4=(     2,     6) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=215000 | state=2 | pc= 2 | op=2 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 4 | wr_data=(     2,     6) | R3=(     4,    -2) | R4=(     2,     6) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=225000 | state=3 | pc= 2 | op=2 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 4 | wr_data=(     2,     6) | R3=(     4,    -2) | R4=(     2,     6) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=305000 | state=3 | pc= 2 | op=2 | vld=1 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 4 | wr_data=(     2,     6) | R3=(     4,    -2) | R4=(     2,     6) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=315000 | state=4 | pc= 2 | op=2 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 4 | wr_data=(     2,     6) | R3=(     4,    -2) | R4=(     2,     6) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=325000 | state=0 | pc= 3 | op=2 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=1 | wr_addr= 5 | wr_data=(    11,   -10) | R3=(     4,    -2) | R4=(     2,     6) | R5=(     0,     0) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=335000 | state=1 | pc= 3 | op=2 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 5 | wr_data=(    11,   -10) | R3=(     4,    -2) | R4=(     2,     6) | R5=(    11,   -10) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=345000 | state=2 | pc= 3 | op=4 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 5 | wr_data=(    11,   -10) | R3=(     4,    -2) | R4=(     2,     6) | R5=(    11,   -10) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=355000 | state=3 | pc= 3 | op=4 | vld=0 | ovf=0 | z=0 | nr=0 | ni=1 | wr_en=0 | wr_addr= 5 | wr_data=(    11,   -10) | R3=(     4,    -2) | R4=(     2,     6) | R5=(    11,   -10) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=405000 | state=3 | pc= 3 | op=4 | vld=1 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 5 | wr_data=(    11,   -10) | R3=(     4,    -2) | R4=(     2,     6) | R5=(    11,   -10) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=415000 | state=4 | pc= 3 | op=4 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 5 | wr_data=(    11,   -10) | R3=(     4,    -2) | R4=(     2,     6) | R5=(    11,   -10) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=425000 | state=0 | pc= 4 | op=4 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=1 | wr_addr= 9 | wr_data=(    13,     0) | R3=(     4,    -2) | R4=(     2,     6) | R5=(    11,   -10) | R8=(     0,     0) | R9=(     0,     0) | halted=0
+# time=435000 | state=1 | pc= 4 | op=4 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 9 | wr_data=(    13,     0) | R3=(     4,    -2) | R4=(     2,     6) | R5=(    11,   -10) | R8=(     0,     0) | R9=(    13,     0) | halted=0
+# time=445000 | state=2 | pc= 4 | op=3 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 9 | wr_data=(    13,     0) | R3=(     4,    -2) | R4=(     2,     6) | R5=(    11,   -10) | R8=(     0,     0) | R9=(    13,     0) | halted=0
+# time=455000 | state=3 | pc= 4 | op=3 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 9 | wr_data=(    13,     0) | R3=(     4,    -2) | R4=(     2,     6) | R5=(    11,   -10) | R8=(     0,     0) | R9=(    13,     0) | halted=0
+# time=485000 | state=3 | pc= 4 | op=3 | vld=1 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 9 | wr_data=(    13,     0) | R3=(     4,    -2) | R4=(     2,     6) | R5=(    11,   -10) | R8=(     0,     0) | R9=(    13,     0) | halted=0
+# time=495000 | state=4 | pc= 4 | op=3 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr= 9 | wr_data=(    13,     0) | R3=(     4,    -2) | R4=(     2,     6) | R5=(    11,   -10) | R8=(     0,     0) | R9=(    13,     0) | halted=0
+# time=505000 | state=0 | pc= 5 | op=3 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=1 | wr_addr=10 | wr_data=(     1,     4) | R3=(     4,    -2) | R4=(     2,     6) | R5=(    11,   -10) | R8=(     0,     0) | R9=(    13,     0) | halted=0
+# time=515000 | state=1 | pc= 5 | op=3 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr=10 | wr_data=(     1,     4) | R3=(     4,    -2) | R4=(     2,     6) | R5=(    11,   -10) | R8=(     0,     0) | R9=(    13,     0) | halted=0
+# time=525000 | state=5 | pc= 5 | op=7 | vld=0 | ovf=0 | z=0 | nr=0 | ni=0 | wr_en=0 | wr_addr=10 | wr_data=(     1,     4) | R3=(     4,    -2) | R4=(     2,     6) | R5=(    11,   -10) | R8=(     0,     0) | R9=(    13,     0) | halted=1
+# 
+# Final register values:
+# R3 = 4 + (-2)i
+# R4 = 2 + (6)i
+# R5 = 11 + (-10)i
+# R8 = 0 + (0)i
+# R9 = 13 + (0)i
+# Break in Module Tester at C:/Users/user1/Downloads/Code/Tester.v line 90
+# Compile of SignedAddSub.v was successful.
+# Compile of SignedMultiplier.v was successful.
+# Compile of Conjugate_Complex.v was successful.
+# Compile of ComplexALU.v was successful.
+# Compile of InstructionMemory.v was successful.
+# Compile of ComplexRegisterFile.v was successful.
+# Compile of ComplexComputer.v was successful.
+# Compile of Tester.v was successful.
+# 8 compiles, 0 failed with no errors. 
+vsim -gui work.Tester
+# vsim -gui work.Tester 
+# Loading work.Tester
+# Loading work.ComplexComputer
+# Loading work.InstructionMemory
+# Loading work.ComplexRegisterFile
+# Loading work.ComplexALU
+# Loading work.SignedAddSub
+# Loading work.SignedMultiplier
+# Loading work.Conjugate_Complex
+# ** Warning: (vsim-8607) C:/Users/user1/Downloads/Code/ComplexALU.v(176): Non-positive replication multiplier inside concat. Replication will be ignored.
+# 
+add wave -position insertpoint sim:/Tester/*
+run -all
+# t=0 | st=0 | pc=0 | op=5 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=0 data=(0,0) | R3=(0,0) R4=(0,0) R5=(0,0) | halted=0
+# t=25000 | st=1 | pc=0 | op=5 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=0 data=(0,0) | R3=(0,0) R4=(0,0) R5=(0,0) | halted=0
+# t=35000 | st=2 | pc=0 | op=0 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=0 data=(0,0) | R3=(0,0) R4=(0,0) R5=(0,0) | halted=0
+# t=45000 | st=3 | pc=0 | op=0 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=0 data=(0,0) | R3=(0,0) R4=(0,0) R5=(0,0) | halted=0
+# t=85000 | st=3 | pc=0 | op=0 | vld=1 | ovf=0 z=0 nr=0 ni=1 | wr=0 addr=0 data=(0,0) | R3=(0,0) R4=(0,0) R5=(0,0) | halted=0
+# t=95000 | st=4 | pc=0 | op=0 | vld=0 | ovf=0 z=0 nr=0 ni=1 | wr=0 addr=0 data=(0,0) | R3=(0,0) R4=(0,0) R5=(0,0) | halted=0
+# t=105000 | st=0 | pc=1 | op=0 | vld=0 | ovf=0 z=0 nr=0 ni=1 | wr=1 addr=3 data=(4,-2) | R3=(0,0) R4=(0,0) R5=(0,0) | halted=0
+# t=115000 | st=1 | pc=1 | op=0 | vld=0 | ovf=0 z=0 nr=0 ni=1 | wr=0 addr=3 data=(4,-2) | R3=(4,-2) R4=(0,0) R5=(0,0) | halted=0
+# t=125000 | st=2 | pc=1 | op=1 | vld=0 | ovf=0 z=0 nr=0 ni=1 | wr=0 addr=3 data=(4,-2) | R3=(4,-2) R4=(0,0) R5=(0,0) | halted=0
+# t=135000 | st=3 | pc=1 | op=1 | vld=0 | ovf=0 z=0 nr=0 ni=1 | wr=0 addr=3 data=(4,-2) | R3=(4,-2) R4=(0,0) R5=(0,0) | halted=0
+# t=175000 | st=3 | pc=1 | op=1 | vld=1 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=3 data=(4,-2) | R3=(4,-2) R4=(0,0) R5=(0,0) | halted=0
+# t=185000 | st=4 | pc=1 | op=1 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=3 data=(4,-2) | R3=(4,-2) R4=(0,0) R5=(0,0) | halted=0
+# t=195000 | st=0 | pc=2 | op=1 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=1 addr=4 data=(2,6) | R3=(4,-2) R4=(0,0) R5=(0,0) | halted=0
+# t=205000 | st=1 | pc=2 | op=1 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=4 data=(2,6) | R3=(4,-2) R4=(2,6) R5=(0,0) | halted=0
+# t=215000 | st=2 | pc=2 | op=2 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=4 data=(2,6) | R3=(4,-2) R4=(2,6) R5=(0,0) | halted=0
+# t=225000 | st=3 | pc=2 | op=2 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=4 data=(2,6) | R3=(4,-2) R4=(2,6) R5=(0,0) | halted=0
+# t=305000 | st=3 | pc=2 | op=2 | vld=1 | ovf=0 z=0 nr=0 ni=1 | wr=0 addr=4 data=(2,6) | R3=(4,-2) R4=(2,6) R5=(0,0) | halted=0
+# t=315000 | st=4 | pc=2 | op=2 | vld=0 | ovf=0 z=0 nr=0 ni=1 | wr=0 addr=4 data=(2,6) | R3=(4,-2) R4=(2,6) R5=(0,0) | halted=0
+# t=325000 | st=0 | pc=3 | op=2 | vld=0 | ovf=0 z=0 nr=0 ni=1 | wr=1 addr=5 data=(11,-10) | R3=(4,-2) R4=(2,6) R5=(0,0) | halted=0
+# t=335000 | st=1 | pc=3 | op=2 | vld=0 | ovf=0 z=0 nr=0 ni=1 | wr=0 addr=5 data=(11,-10) | R3=(4,-2) R4=(2,6) R5=(11,-10) | halted=0
+# t=345000 | st=2 | pc=3 | op=4 | vld=0 | ovf=0 z=0 nr=0 ni=1 | wr=0 addr=5 data=(11,-10) | R3=(4,-2) R4=(2,6) R5=(11,-10) | halted=0
+# t=355000 | st=3 | pc=3 | op=4 | vld=0 | ovf=0 z=0 nr=0 ni=1 | wr=0 addr=5 data=(11,-10) | R3=(4,-2) R4=(2,6) R5=(11,-10) | halted=0
+# t=405000 | st=3 | pc=3 | op=4 | vld=1 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=5 data=(11,-10) | R3=(4,-2) R4=(2,6) R5=(11,-10) | halted=0
+# t=415000 | st=4 | pc=3 | op=4 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=5 data=(11,-10) | R3=(4,-2) R4=(2,6) R5=(11,-10) | halted=0
+# t=425000 | st=0 | pc=4 | op=4 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=1 addr=9 data=(13,0) | R3=(4,-2) R4=(2,6) R5=(11,-10) | halted=0
+# t=435000 | st=1 | pc=4 | op=4 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=9 data=(13,0) | R3=(4,-2) R4=(2,6) R5=(11,-10) | halted=0
+# t=445000 | st=2 | pc=4 | op=3 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=9 data=(13,0) | R3=(4,-2) R4=(2,6) R5=(11,-10) | halted=0
+# t=455000 | st=3 | pc=4 | op=3 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=9 data=(13,0) | R3=(4,-2) R4=(2,6) R5=(11,-10) | halted=0
+# t=485000 | st=3 | pc=4 | op=3 | vld=1 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=9 data=(13,0) | R3=(4,-2) R4=(2,6) R5=(11,-10) | halted=0
+# t=495000 | st=4 | pc=4 | op=3 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=9 data=(13,0) | R3=(4,-2) R4=(2,6) R5=(11,-10) | halted=0
+# t=505000 | st=0 | pc=5 | op=3 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=1 addr=10 data=(1,4) | R3=(4,-2) R4=(2,6) R5=(11,-10) | halted=0
+# t=515000 | st=1 | pc=5 | op=3 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=10 data=(1,4) | R3=(4,-2) R4=(2,6) R5=(11,-10) | halted=0
+# t=525000 | st=5 | pc=5 | op=7 | vld=0 | ovf=0 z=0 nr=0 ni=0 | wr=0 addr=10 data=(1,4) | R3=(4,-2) R4=(2,6) R5=(11,-10) | halted=1
+# 
+# --- Final Register Values ---
+# R3 = 4 + (-2)i
+# R4 = 2 + (6)i
+# R5 = 11 + (-10)i
+# R8 = 0 + (0)i
+# R9 = 13 + (0)i
+# Break in Module Tester at C:/Users/user1/Downloads/Code/Tester.v line 55
+# WARNING: No extended dataflow license exists

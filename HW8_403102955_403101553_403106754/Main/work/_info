@@ -1,0 +1,165 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\13.0sp1
+vComplexALU
+!i10b 1
+Z1 !s100 GbPd^XNf@f>ajU>m8:a5I2
+Z2 I0z[oBhgE9C6cigVVdj47;1
+Z3 VN2BY^H4Nig3iGc5WQTn0B3
+Z4 dC:\Users\user1\Downloads\Main
+Z5 w1782681401
+Z6 8C:/Users/user1/Downloads/Main/ComplexALU.v
+Z7 FC:/Users/user1/Downloads/Main/ComplexALU.v
+L0 3
+Z8 OV;L;10.1d;51
+r1
+!s85 0
+31
+!s108 1782717241.091000
+!s107 C:/Users/user1/Downloads/Main/ComplexALU.v|
+Z9 !s90 -reportprogress|300|-work|work|C:/Users/user1/Downloads/Main/ComplexALU.v|
+!s101 -O0
+Z10 o-work work -O0
+Z11 n@complex@a@l@u
+vComplexComputer
+Z12 !s100 iSbQJcXASR?f3menMKZ<=0
+Z13 IL]XbGQnj@1H_?d6Gijo`Z1
+Z14 VkFf6hDT=P_W?1ol6i^Mj_3
+R4
+Z15 w1782716976
+Z16 8C:/Users/user1/Downloads/Main/ComplexComputer.v
+Z17 FC:/Users/user1/Downloads/Main/ComplexComputer.v
+L0 3
+R8
+r1
+31
+Z18 !s90 -reportprogress|300|-work|work|C:/Users/user1/Downloads/Main/ComplexComputer.v|
+R10
+Z19 n@complex@computer
+Z20 !s108 1782717240.836000
+Z21 !s107 C:/Users/user1/Downloads/Main/ComplexComputer.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vComplexRegisterFile
+Z22 !s100 SbGA^kf3hUP8b0aEI0LB93
+Z23 IcZ5clMm0?LClFXO@CjlLJ3
+Z24 VIBmCfd1G@nzc4RR<GDdhM2
+R4
+Z25 w1782716959
+Z26 8C:/Users/user1/Downloads/Main/ComplexRegisterFile.v
+Z27 FC:/Users/user1/Downloads/Main/ComplexRegisterFile.v
+L0 3
+R8
+r1
+31
+Z28 !s90 -reportprogress|300|-work|work|C:/Users/user1/Downloads/Main/ComplexRegisterFile.v|
+R10
+Z29 n@complex@register@file
+Z30 !s108 1782717240.710000
+Z31 !s107 C:/Users/user1/Downloads/Main/ComplexRegisterFile.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vConjugate_Complex
+Z32 !s100 1XgL?=OP3TjD4_]WOP;1`0
+Z33 Imo6nL8JX<2moP`ZZQeK?81
+Z34 VjVR6`_7hgD8k@bZOb5<Tg0
+R4
+Z35 w1782681417
+Z36 8C:/Users/user1/Downloads/Main/Conjugate_Complex.v
+Z37 FC:/Users/user1/Downloads/Main/Conjugate_Complex.v
+L0 3
+R8
+r1
+31
+Z38 !s90 -reportprogress|300|-work|work|C:/Users/user1/Downloads/Main/Conjugate_Complex.v|
+R10
+Z39 n@conjugate_@complex
+!i10b 1
+!s85 0
+Z40 !s108 1782717241.030000
+Z41 !s107 C:/Users/user1/Downloads/Main/Conjugate_Complex.v|
+!s101 -O0
+vInstructionMemory
+Z42 !s100 n7`7YPS`C1P=f6bnI2Q8U2
+Z43 IBG@0AF`4TB4R7NEcS:hD<3
+Z44 VKJka:880d<lO1Q>=i>4KA2
+R4
+Z45 w1782716942
+Z46 8C:/Users/user1/Downloads/Main/InstructionMemory.v
+Z47 FC:/Users/user1/Downloads/Main/InstructionMemory.v
+L0 3
+R8
+r1
+31
+Z48 !s90 -reportprogress|300|-work|work|C:/Users/user1/Downloads/Main/InstructionMemory.v|
+R10
+Z49 n@instruction@memory
+Z50 !s108 1782717240.648000
+Z51 !s107 C:/Users/user1/Downloads/Main/InstructionMemory.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vSignedAddSub
+Z52 !s100 ziDKX`UXNzgOC;TRoMfkS0
+Z53 ImSiH]6^Y8;`S0S>44=h?H0
+Z54 V`BKdJ<Xie>4Q7ZjJ3YQ2L0
+R4
+Z55 w1782681464
+Z56 8C:/Users/user1/Downloads/Main/SignedAddSub.v
+Z57 FC:/Users/user1/Downloads/Main/SignedAddSub.v
+L0 3
+R8
+r1
+31
+Z58 !s90 -reportprogress|300|-work|work|C:/Users/user1/Downloads/Main/SignedAddSub.v|
+R10
+Z59 n@signed@add@sub
+Z60 !s108 1782717240.904000
+Z61 !s107 C:/Users/user1/Downloads/Main/SignedAddSub.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vSignedMultiplier
+Z62 !s100 OiVOzbbK@X;MClM4]]]Zg0
+Z63 In65W9CX`O_TWbR[<<PZi@1
+Z64 Ve_V:3^d30n_b9GP:T>XP>1
+R4
+Z65 w1782681440
+Z66 8C:/Users/user1/Downloads/Main/SignedMultiplier.v
+Z67 FC:/Users/user1/Downloads/Main/SignedMultiplier.v
+L0 1
+R8
+r1
+31
+Z68 !s90 -reportprogress|300|-work|work|C:/Users/user1/Downloads/Main/SignedMultiplier.v|
+R10
+Z69 n@signed@multiplier
+Z70 !s108 1782717240.966000
+Z71 !s107 C:/Users/user1/Downloads/Main/SignedMultiplier.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vTester
+Z72 !s100 U=ke`aBG=0VIh8l<W:LX?1
+Z73 IaDYl]4GhS][?1kE]Ng1XG3
+Z74 V`zQh`?00IXoHl3_:;i?N13
+R4
+Z75 w1782717184
+Z76 8C:/Users/user1/Downloads/Main/Tester.v
+Z77 FC:/Users/user1/Downloads/Main/Tester.v
+L0 3
+R8
+r1
+31
+Z78 !s90 -reportprogress|300|-work|work|C:/Users/user1/Downloads/Main/Tester.v|
+R10
+Z79 n@tester
+Z80 !s108 1782717240.775000
+Z81 !s107 C:/Users/user1/Downloads/Main/Tester.v|
+!i10b 1
+!s85 0
+!s101 -O0

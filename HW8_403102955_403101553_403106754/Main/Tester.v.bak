@@ -1,0 +1,103 @@
+`timescale 1ns/1ps
+
+module Tester();
+    reg clk;
+    reg rstN;
+    
+    wire [4:0] pc;
+    wire [31:0] instruction;
+    wire [2:0] opcode;
+    
+    wire signed [15:0] r3_real;
+    wire signed [15:0] r3_imag;
+    wire signed [15:0] r4_real;
+    wire signed [15:0] r4_imag;
+    wire signed [15:0] r5_real;
+    wire signed [15:0] r5_imag;
+    wire signed [15:0] r8_real;
+    wire signed [15:0] r8_imag;
+    wire signed [15:0] r9_real;
+    wire signed [15:0] r9_imag;
+    
+    wire halted;
+    wire [2:0] state;
+    
+    wire alu_valid;
+    wire alu_overflow;
+    
+    wire write_enable;
+    wire [4:0] write_addr;
+    
+    wire signed [15:0] write_real;
+    wire signed [15:0] write_imag;
+
+    ComplexComputer uut (
+        .clk(clk),
+        .rstN(rstN),
+        .pc_out(pc),
+        .instruction_out(instruction),
+        .opcode_out(opcode),
+        
+        .r3_real(r3_real),
+        .r3_imag(r3_imag),
+        .r4_real(r4_real),
+        .r4_imag(r4_imag),
+        .r5_real(r5_real),
+        .r5_imag(r5_imag),
+        .r8_real(r8_real),
+        .r8_imag(r8_imag),
+        .r9_real(r9_real),
+        .r9_imag(r9_imag),
+        
+        .halted(halted),
+        .state_out(state),
+        
+        .alu_valid_out(alu_valid),
+        .alu_overflow_out(alu_overflow),
+        
+        .write_enable_out(write_enable),
+        .write_addr_out(write_addr),
+        .write_real_out(write_real),
+        .write_imag_out(write_imag)
+    );
+
+    initial begin
+        clk = 1'b0;
+        forever #5 clk = ~clk;
+    end
+
+    initial begin
+        rstN = 1'b0;
+        
+        #20;
+        rstN = 1'b1;
+        
+        #800;
+        
+        $display("\nFinal register values:");
+        $display("R3 = %0d + (%0d)i", r3_real, r3_imag);
+        $display("R4 = %0d + (%0d)i", r4_real, r4_imag);
+        $display("R5 = %0d + (%0d)i", r5_real, r5_imag);
+        $display("R8 = %0d + (%0d)i", r8_real, r8_imag);
+        $display("R9 = %0d + (%0d)i", r9_real, r9_imag);
+        
+        $stop;
+    end
+
+    initial begin
+        $monitor(
+            "time=%0t | state=%d | pc=%d | opcode=%d | alu_valid=%b | alu_overflow=%b | write_en=%b | write_addr=%d | write_data=%d+(%d)i | R3=%d+(%d)i | R4=%d+(%d)i | R5=%d+(%d)i | R8=%d+(%d)i | R9=%d+(%d)i | halted=%b",
+            $time,
+            state, pc, opcode,
+            alu_valid, alu_overflow, // سیگنال‌های آپدیت شده
+            write_enable, write_addr, write_real, write_imag,
+            r3_real, r3_imag,
+            r4_real, r4_imag,
+            r5_real, r5_imag,
+            r8_real, r8_imag,
+            r9_real, r9_imag,
+            halted
+        );
+    end
+
+endmodule

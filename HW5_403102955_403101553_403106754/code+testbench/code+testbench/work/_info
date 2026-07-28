@@ -1,0 +1,84 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\13.0sp1
+vBooth_MUL
+Z1 !s100 GYIU4<G2Ti_ZF8BA<AVN_1
+Z2 I5j6DBj12;IGQBXaCo0TB>0
+Z3 VFFMYz2GG?W?89Whm0EzSY2
+Z4 dC:\altera\13.0sp1
+Z5 w1779379622
+Z6 8C:/altera/13.0sp1/booth.v
+Z7 FC:/altera/13.0sp1/booth.v
+L0 1
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -reportprogress|300|-work|work|C:/altera/13.0sp1/booth.v|
+Z10 o-work work -O0
+Z11 n@booth_@m@u@l
+Z12 !s108 1779384257.003000
+Z13 !s107 C:/altera/13.0sp1/booth.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vControl_Unit
+Z14 !s100 3PUz8Rj66gamXV64PmbmT2
+Z15 I7:9Lzk=2`e<[5^j2HzhUY0
+Z16 VLUY8eH1;SEGT=I^k@56^o2
+R4
+Z17 w1779379583
+Z18 8C:/altera/13.0sp1/controlUnit.v
+Z19 FC:/altera/13.0sp1/controlUnit.v
+L0 1
+R8
+r1
+31
+Z20 !s90 -reportprogress|300|-work|work|C:/altera/13.0sp1/controlUnit.v|
+R10
+Z21 n@control_@unit
+!i10b 1
+!s85 0
+Z22 !s108 1779384257.133000
+Z23 !s107 C:/altera/13.0sp1/controlUnit.v|
+!s101 -O0
+vDatapath
+Z24 !s100 >>nLc5?^;SI784f>?9`T:2
+Z25 IK]F2T@GAG=RL5_b1^PQ@P0
+Z26 VUjj<MOGR8ad7P[EB6A?n:1
+R4
+Z27 w1779380145
+Z28 8C:/altera/13.0sp1/datapath.v
+Z29 FC:/altera/13.0sp1/datapath.v
+L0 1
+R8
+r1
+31
+Z30 !s90 -reportprogress|300|-work|work|C:/altera/13.0sp1/datapath.v|
+R10
+Z31 n@datapath
+Z32 !s108 1779384257.069000
+Z33 !s107 C:/altera/13.0sp1/datapath.v|
+!i10b 1
+!s85 0
+!s101 -O0
+vtb
+!i10b 1
+Z34 !s100 bAJnMV<hm1ZRi>i?1a5WQ1
+Z35 IaPlPLT[AAcPk?RTh@_ljf3
+Z36 VV@Xn<HnSRM[I5c1?BH]3a3
+R4
+Z37 w1779379819
+Z38 8C:/altera/13.0sp1/tb.v
+Z39 FC:/altera/13.0sp1/tb.v
+L0 1
+R8
+r1
+!s85 0
+31
+!s108 1779384257.193000
+!s107 C:/altera/13.0sp1/tb.v|
+Z40 !s90 -reportprogress|300|-work|work|C:/altera/13.0sp1/tb.v|
+!s101 -O0
+R10

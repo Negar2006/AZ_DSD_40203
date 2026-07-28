@@ -1,0 +1,165 @@
+m255
+K3
+13
+cModel Technology
+Z0 dD:\University\Semester_5\DSD_Lab\Exp2\simulation\qsim
+vFinal
+Z1 !s100 ;l<DNmf?TZ^dXSZDY;J<Q2
+Z2 I9HO0VOEQjk;RhhBN:>8?A1
+Z3 VnjXcS_3ofcN8SPjMAhYAA0
+Z4 dC:\altera\13.0sp1\simulation\qsim
+Z5 w1777552078
+Z6 8Exp2.vo
+Z7 FExp2.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|Exp2.vo|
+Z10 o-work work -O0
+Z11 n@final
+!i10b 1
+!s85 0
+Z12 !s108 1777847597.123000
+Z13 !s107 Exp2.vo|
+!s101 -O0
+vFinal_vlg_check_tst
+!i10b 1
+Z14 !s100 P?@H]ZP<J3Bg`F1N3NOT51
+Z15 I:LnlWZHPORBgl7dLXlg]N0
+Z16 V<a2OPJ3hIJFEYKQ`n?lZF1
+R4
+Z17 w1777847596
+Z18 8Exp2.vt
+Z19 FExp2.vt
+L0 67
+R8
+r1
+!s85 0
+31
+Z20 !s108 1777847597.179000
+Z21 !s107 Exp2.vt|
+Z22 !s90 -work|work|Exp2.vt|
+!s101 -O0
+R10
+Z23 n@final_vlg_check_tst
+vFinal_vlg_sample_tst
+!i10b 1
+Z24 !s100 Q]=57X6O2jVfzcJhhZN2g2
+Z25 IVV<E^=bI9=Z^W`2>E3gDj1
+Z26 VOTlZUk_YUSW]H_a88YQXD1
+R4
+R17
+R18
+R19
+L0 29
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z27 n@final_vlg_sample_tst
+vFinal_vlg_vec_tst
+!i10b 1
+!s100 ?DUDJlD=;Toh;Hi;z?l0d3
+I23iY>^g:CUbSb8BEi1=D?3
+Z28 VYTWh8Y25I>K6d>A]RO>PP0
+R4
+R17
+R18
+R19
+Z29 L0 269
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z30 n@final_vlg_vec_tst
+vUpDownCounter
+Z31 IO97hmAbeCgCH_[?`ZlT9Q1
+Z32 V8O<PlZNa<Ih=XcEoOBoL12
+Z33 dD:\University\Semester_5\DSD_Lab\Exp2\simulation\qsim
+Z34 w1688920371
+R6
+R7
+L0 31
+R8
+r1
+31
+R10
+Z35 n@up@down@counter
+Z36 !s100 0DD`=TV_QO48>5EePCLoZ1
+Z37 !s108 1688920371.927000
+R13
+R9
+!i10b 1
+!s85 0
+!s101 -O0
+vUpDownCounter_vlg_check_tst
+Z38 I0cSUIT]8nH>8Z@3FNPz0M0
+Z39 VaHVhQG7bXa3Fbm3c]W0bA3
+R33
+Z40 w1688920367
+Z41 8UpDownCounter_waveform.vwf.vt
+Z42 FUpDownCounter_waveform.vwf.vt
+L0 63
+R8
+r1
+31
+Z43 !s108 1688920372.054000
+Z44 !s107 UpDownCounter_waveform.vwf.vt|
+Z45 !s90 -work|work|UpDownCounter_waveform.vwf.vt|
+R10
+Z46 n@up@down@counter_vlg_check_tst
+Z47 !s100 kMd>]Z25`:59lV>CGYn8l3
+!i10b 1
+!s85 0
+!s101 -O0
+vUpDownCounter_vlg_sample_tst
+Z48 Iz_nKX6DWdC<ge4C9b`EL<2
+Z49 V[kV=1:DGN]6a>XzQ:KJI30
+R33
+R40
+R41
+R42
+L0 29
+R8
+r1
+31
+R43
+R44
+R45
+R10
+Z50 n@up@down@counter_vlg_sample_tst
+Z51 !s100 >cDK2c@f^e<oMnhEJBY;h2
+!i10b 1
+!s85 0
+!s101 -O0
+vUpDownCounter_vlg_vec_tst
+Z52 I[SOPaK0;0>WjLk9IX3KIQ2
+Z53 VN@S9iR=260boAg<G1[mAW1
+R33
+R40
+R41
+R42
+Z54 L0 211
+R8
+r1
+31
+R43
+R44
+R45
+R10
+Z55 n@up@down@counter_vlg_vec_tst
+Z56 !s100 E^hKLbm63F04>ma25bdM60
+!i10b 1
+!s85 0
+!s101 -O0
